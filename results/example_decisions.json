@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "windows": [
+    {
+      "start_s": 480.0,
+      "end_s": 1620.0,
+      "label": null,
+      "top_candidate": "high_inclination",
+      "known_class_confidence": 1.0,
+      "support_distance": 3.0693086160313365,
+      "abstention_reasons": [
+        "outside_class_support"
+      ]
+    },
+    {
+      "start_s": 1680.0,
+      "end_s": 2820.0,
+      "label": null,
+      "top_candidate": "high_inclination",
+      "known_class_confidence": 1.0,
+      "support_distance": 3.0695672730864425,
+      "abstention_reasons": [
+        "outside_class_support"
+      ]
+    },
+    {
+      "start_s": 2880.0,
+      "end_s": 4020.0,
+      "label": null,
+      "top_candidate": "high_inclination",
+      "known_class_confidence": 1.0,
+      "support_distance": 3.069734639416217,
+      "abstention_reasons": [
+        "outside_class_support"
+      ]
+    },
+    {
+      "start_s": 4080.0,
+      "end_s": 5220.0,
+      "label": null,
+      "top_candidate": "high_inclination",
+      "known_class_confidence": 1.0,
+      "support_distance": 3.0697251299656614,
+      "abstention_reasons": [
+        "outside_class_support"
+      ]
+    }
+  ]
+}
